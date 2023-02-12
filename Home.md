@@ -1,4 +1,3 @@
-# Unreal Engine Plugin: Elementus Modules
 ![HighresScreenshot00001](https://user-images.githubusercontent.com/77353979/218318475-cb5c7f62-8ec8-43a3-a4a1-6b4b5104a362.png)
 
 An Unreal Engine plugin containing all modules and dependencies that were created for [Project Elementus](https://github.com/lucoiso/UEProject_Elementus).
