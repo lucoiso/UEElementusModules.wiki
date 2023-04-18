@@ -25,3 +25,6 @@ As a plugin, it is easier to organize, update and insert the content into alread
 * Unreal Engine 5.1+.
 * Visual Studio 2019 or 2022 with the module Game Development with C++.
 * Git w/ Git LFS.
+
+## Links
+* [💖 Support Me](https://github.com/sponsors/lucoiso)  
